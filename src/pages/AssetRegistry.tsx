@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { CloudUpload, History, Activity, Info, Check, RefreshCw, X } from 'lucide-react';
 import { cn } from '../lib/utils';
-import { apiGetUploadedFiles, apiUploadFile, UploadedFile } from '../lib/api';
+import { apiGetUploadedFiles, apiUploadFile, type UploadedFile } from '../lib/api';
 
 const PIPELINE_STEPS = [
   { label: 'Dataset Validated', desc: 'Rows verified for schema compliance.' },

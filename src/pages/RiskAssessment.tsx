@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { AlertTriangle, AlertCircle, Clock, Info, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { apiGetRiskSummary, apiGetRiskAssets, RiskSummary, RiskAsset } from '../lib/api';
+import { apiGetRiskSummary, apiGetRiskAssets, type RiskSummary, type RiskAsset } from '../lib/api';
 
 function RiskBadge({ level }: { level: string }) {
   const map: Record<string, string> = {

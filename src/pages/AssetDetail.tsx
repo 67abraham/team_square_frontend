@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { ChevronRight, Download, Edit2, TrendingDown, Bot, Wrench, Info, AlertCircle } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
-import { apiGetAssetById, apiExecuteWorkOrder, Asset } from '../lib/api';
+import { apiGetAssetById, apiExecuteWorkOrder, type Asset } from '../lib/api';
 
 function HealthGauge({ score }: { score: number }) {
   const pct = score / 100;
